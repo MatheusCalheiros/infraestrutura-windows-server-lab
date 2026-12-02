@@ -186,7 +186,7 @@ Ambiente corporativo funcional contendo:
 
 ##  Objetivo Profissional
 
-Projeto desenvolvido com foco em atuação como estagiário ou júnior em:
+Projeto desenvolvido com foco em atuação em:
 
 -   Analise de Suporte
 -   Analise de Infraestrutura
